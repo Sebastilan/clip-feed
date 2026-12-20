@@ -1,0 +1,6 @@
+v/
+state/
+__pycache__/
+*.apk
+.env
+*.jks

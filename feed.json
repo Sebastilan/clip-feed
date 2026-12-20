@@ -1,0 +1,4 @@
+[
+  {"id":"one","series":"示例","ep":1,"eps":2,"title":"第一段","dur":30,"f":"v/one.mp4","pub":false},
+  {"id":"two","series":"示例","ep":2,"eps":2,"title":"第二段","dur":45,"f":"v/two.mp4","pub":false}
+]
